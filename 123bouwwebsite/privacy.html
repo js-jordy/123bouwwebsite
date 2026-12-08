@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy | 123zzpwebsite.nl</title>
+<meta name="description" content="Privacy- en cookie-informatie van 123zzpwebsite.nl: contactformulieren, toestemming en Meta Pixel.">
+<link rel="icon" type="image/png" href="/assets/images/favicon-123.png?v=4">
+<link rel="stylesheet" href="shared.css">
+<style>
+.privacy-page{padding:48px 20px 72px}
+.privacy-page .max{max-width:720px}
+.privacy-page h1{font-family:var(--serif);font-size:clamp(32px,5vw,48px);line-height:1.1;margin:12px 0 18px}
+.privacy-page h2{font-family:var(--sans);font-size:20px;margin:28px 0 8px}
+.privacy-page p,.privacy-page li{color:var(--text-secondary);font-size:15px;line-height:1.7}
+.privacy-page a{color:var(--orange)}
+.privacy-top{display:flex;align-items:center;height:64px;padding:0 20px;background:#0B1220}
+.privacy-top img{height:28px;width:auto}
+</style>
+</head>
+<body>
+<header class="privacy-top">
+  <a href="/" aria-label="123zzpwebsite.nl, Home"><img src="assets/images/123zzpwebsite-logo-transparent.png" alt="123zzpwebsite.nl"></a>
+</header>
+<main class="privacy-page">
+  <article class="max">
+    <h1>Privacy</h1>
+    <p>123zzpwebsite.nl bouwt websites voor zzp’ers en kleine ondernemers. Op deze pagina staat welke gegevens we verwerken via de website, en welke tracking alleen na toestemming draait.</p>
+
+    <h2>Contactformulieren</h2>
+    <p>Via de formulieren op de site kun je een bericht sturen. We vragen om gegevens zoals je naam, bedrijfsnaam, e-mailadres, telefoonnummer en een optionele toelichting. Op de campagnepagina voor schilders vragen we ook waar we je mee kunnen helpen.</p>
+    <p>We gebruiken die gegevens om je aanvraag te lezen en te beantwoorden. De formulieren worden verwerkt via Netlify Forms. Verplichte velden zijn alleen wat nodig is om contact met je op te nemen.</p>
+    <p>Op de campagnepagina <a href="/voorbeeld/schilder">/voorbeeld/schilder</a> bewaren we daarnaast, als ze in de link staan, de campagnegegevens utm_source, utm_medium, utm_campaign en utm_content. Die sturen we mee met het formulier, zodat we kunnen zien welke advertentie bij de aanvraag hoort. We bewaren ze voor de duur van je bezoek in de sessionStorage van je browser, onder de sleutel <code>zzp-campaign-utm</code>.</p>
+
+    <h2 id="cookies">Cookies en Meta Pixel</h2>
+    <p>Op de campagnepagina kan Meta Pixel worden geladen. Dat doen we alleen nadat je marketingtoestemming hebt gegeven. Zonder die toestemming wordt het script niet geladen en worden geen Meta-gebeurtenissen verstuurd.</p>
+    <p>Na toestemming meten we drie standaardgebeurtenissen: PageView, ViewContent en Lead. Lead gaat alleen mee nadat het formulier succesvol is verstuurd. We gebruiken dit om te zien of de advertentiecampagne werkt. We hebben geen Conversions API en geen andere marketingpixels op deze site.</p>
+    <p>Meta kan daarna eigen cookies plaatsen, zoals <code>_fbp</code>, om het bezoek aan de advertentie te koppelen. Meta is daarbij ontvanger van die meetgegevens. Zonder een ingesteld Pixel-ID wordt er ook ná toestemming niets naar Meta gestuurd.</p>
+
+    <h2>Toestemming</h2>
+    <p>Bij je eerste bezoek aan de campagnepagina kun je marketingmeting accepteren of weigeren. Beide keuzes zijn even duidelijk beschikbaar. Weigeren heeft geen gevolg voor de website: pagina’s, het formulier en WhatsApp blijven werken.</p>
+    <p>Je keuze bewaren we lokaal in localStorage onder de sleutel <code>zzp-marketing-consent</code>, met de waarde granted of denied. Dat is geen marketingcookie. Het zorgt ervoor dat we je keuze onthouden en het Pixel niet opnieuw vragen tot je die wijzigt.</p>
+
+    <h2>Toestemming intrekken</h2>
+    <p>Onderaan de campagnepagina staat Cookievoorkeuren. Daar kun je alsnog weigeren of accepteren. Na weigeren sturen we geen nieuwe Meta-gebeurtenissen meer. Een meting die al was verstuurd terwijl je eerder toestemming had, kunnen we niet terughalen.</p>
+
+    <h2>Contact over privacy</h2>
+    <p>Vragen over deze pagina of over je gegevens kun je sturen naar <a href="mailto:jordy@123websitegroep.nl">jordy@123websitegroep.nl</a> of bellen naar 06-59153521.</p>
+  </article>
+</main>
+<footer>
+  <div class="footer-bottom"><div class="footer-copy">© 2026 123zzpwebsite.nl</div><div class="footer-links"><a href="privacy.html">Privacy</a></div></div>
+</footer>
+</body>
+</html>

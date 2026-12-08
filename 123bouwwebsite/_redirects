@@ -3,6 +3,8 @@
 /cases       /cases.html       200
 /over-ons    /over-ons.html    200
 /contact     /contact.html     200
+/voorbeeld/schilder  /voorbeeld/schilder.html  200
+/privacy     /privacy.html     200
 
 # Fallback — stuur 404 naar index
 /*           /index.html       404
